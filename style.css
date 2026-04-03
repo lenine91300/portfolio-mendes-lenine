@@ -205,12 +205,6 @@ nav .links ul li a:hover {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-.section-veille-technologique{
-    max-width: 80%;
-    margin: auto;
-    margin-bottom: 1em;
-}
-
 .section-aPropos h2, .section-parcoursScolaire h2, .section-projets h2, .section-veille-technologique h2 {
     color: #004080;
     margin-bottom: 20px;
@@ -367,6 +361,10 @@ nav .links ul li a:hover {
     box-shadow: 1px 3px 9px rgb(211, 211, 211);
 }
 
+.parcours img{
+    width: 500px;
+}
+
 .resumContent{
     display: flex;
     padding: 10px;
@@ -383,6 +381,73 @@ nav .links ul li a:hover {
 .iconParcours i{
     font-size: 25px;
     color: #004080;
+}
+
+/***********************************************/
+
+/*************** Projet ******************/
+
+
+
+.content-projets {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.projet {
+    flex: 1 1 300px;
+    max-width: 100%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.projet-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/*Stage */
+
+.Stages{
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    justify-content: center;
+}
+
+.projet-image-2 img{
+    width: 500px;
+    justify-content: center;
+}
+
+.certifications{
+    margin-top: 2em;
+}
+
+.list-certifs{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 250px ;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.icon-card{
+    align-items: center;
+}
+
+/*Veille technologique */
+
+.veille-content img{
+    width: 500px;
+}
+
+.veille-content h3{
+    margin-top: 1em;
 }
 
 /************************Section  Formulaire de contact ******************/
